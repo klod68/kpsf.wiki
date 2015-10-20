@@ -4,7 +4,7 @@
 ####_Date:_ 2012-12-30####
 ---
 ###How did all begins?###
-The first version of this project was in 2006, when I was thinking to write a Persistence subsystem using the requirements defined by Scott Ambler in his essay "The Design of a Robust Persistence Layer For Relational Databases". The section 6 "Requirements for a Persistent Layer" enumerates 14 points that a robust persistent layer must meet. While some of the requirements are contradictory or objectionable for an object-oriented persistent layer (support for sql language and transactions, by example), the remaining are good conditions for a full-strength persistent sub-system.
+The first version of this project was in 2006, when I was thinking to write a Persistence subsystem using the requirements defined by Scott Ambler in his essay "The Design of a Robust Persistence Layer For Relational Databases". The section 6 "Requirements for a Persistent Layer" enumerates 14 points that a robust persistent layer must meet. While some of the requirements are contradictory or objectionable for an object-oriented persistent layer (support for SQL language and transactions, e.g), the remaining are good conditions for a full-strength persistent sub-system.
 
 The design of this persistence service is inspired by the chapter 37, "Designing a Persistence Framework with Patterns", of the excellent book "Applying UML and Pattern"s by Craig Larman. This persistence framework implements two mechanisms. One similar of Larman, that uses a database mapper (Fowler), when the client make persistent objects that combines persistence with domain data. The other use metadata-
 based mappers that reads from an XML file the link between object properties and columns or values of the storage mechanism.
